@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="198" viewBox="0 0 820 198" role="img" aria-label="repoforge-studio">
+  <defs>
+    <style>
+      .title { font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 12px; fill: #57606a; }
+      .cmd { font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 13.5px; fill: #14171c; font-weight: 500; }
+      .out { font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 13px; fill: #57606a; }
+      .comment { font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 13px; fill: #8c959f; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="819" height="197" rx="10" fill="#f7f7f5" stroke="#d8dce2"/>
+  <rect x="0.5" y="0.5" width="819" height="38" rx="10" fill="#ffffff" stroke="#d8dce2"/>
+  <rect x="1" y="30" width="818" height="9" fill="#ffffff"/>
+  <line x1="0" y1="38" x2="820" y2="38" stroke="#d8dce2"/>
+  <circle cx="20" cy="19" r="4.5" fill="#8c959f" opacity="0.5"/>
+  <circle cx="36" cy="19" r="4.5" fill="#8c959f" opacity="0.5"/>
+  <circle cx="52" cy="19" r="4.5" fill="#8c959f" opacity="0.5"/>
+  <text x="410" y="23" text-anchor="middle" class="title">repoforge-studio</text>
+  <text x="22" y="74" class="comment"># Run the full test suite (including Python zipfile round-trip)</text>
+  <text x="22" y="98" class="cmd"><tspan fill="#4c8bf5">$</tspan> node --test tests/*.mjs</text>
+  <text x="22" y="122" class="out">pass 12, fail 0</text>
+  <text x="22" y="146" class="comment"># Reproduce local benchmarks</text>
+  <text x="22" y="170" class="cmd"><tspan fill="#4c8bf5">$</tspan> node scripts/bench.mjs</text>
+</svg>

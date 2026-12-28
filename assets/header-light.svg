@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="228" viewBox="0 0 960 228" role="img" aria-label="puzzlecracker18/repoforge-studio header">
+  <defs>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#eceee9" stroke-width="1"/>
+    </pattern>
+    <style>
+      .owner { font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 14px; fill: #57606a; }
+      .name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 48px; font-weight: 700; letter-spacing: -0.03em; fill: #14171c; }
+      .desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 17px; fill: #57606a; }
+      .meta { font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 12.5px; fill: #8c959f; letter-spacing: 0.02em; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="227" rx="10" fill="#f7f7f5" stroke="#d8dce2"/>
+  <rect x="1" y="1" width="958" height="226" rx="9" fill="url(#grid-light)" opacity="0.55"/>
+  <rect x="0.5" y="28" width="4" height="172" rx="2" fill="#4c8bf5"/>
+  <line x1="52" y1="176" x2="908" y2="176" stroke="#d8dce2" stroke-width="1"/>
+  <text x="52" y="54" class="owner">puzzlecracker18/</text>
+  <text x="52" y="102" class="name">repoforge-studio</text>
+  <text x="52" y="138" class="desc">Zero-dependency browser generator for GitHub starter packs (.zip),</text>
+  <text x="52" y="163" class="desc">dark/light SVGs, and README hygiene checks.</text>
+  <text x="52" y="198" class="meta">Static Web / ES Modules   /   MIT</text>
+</svg>
